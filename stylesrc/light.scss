@@ -1,5 +1,8 @@
 @import 'mastodon-vars.scss';
 
+$darkest: rgb(68, 68, 68);
+$vibrant: #40a687;
+
 $bg: $white ;
 $bg2: mix($lightest,$white);
 $fg: $darkest;

@@ -10,9 +10,9 @@
 html,
 body {
   background-color: var(--bg);
-  font-family: "Roboto", roboto, Arial, sans-serif;
+  font-family: 'Open Sans', sans-serif;
   color: var(--fg);
-  font-weight: lighter;
+  font-weight: 400;
   overflow-x: hidden;
   font-size: 100%;
   word-break: break-word;
@@ -79,6 +79,7 @@ a * {
   position: relative;
 }
 .header .header-title {
+  font-weight: bolder;
   font-size: 1.3rem;
 }
 
@@ -136,7 +137,6 @@ a * {
   color: var(--fg);
   text-decoration: none;
   display: block;
-  font-weight: bolder;
 }
 
 .avatar {
