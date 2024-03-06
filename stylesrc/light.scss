@@ -7,7 +7,7 @@ $bg: $white ;
 $bg2: mix($lightest,$white);
 $fg: $darkest;
 $dim: mix($lighter,$darkest,90%);
-$dimmer: mix($lighter,$darkest,80%);
+$dimmer: #dee2e6;
 $link: $vibrant;
 
 @import 'base.scss';
