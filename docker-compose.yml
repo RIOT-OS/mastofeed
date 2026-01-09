@@ -1,0 +1,11 @@
+services:
+  mastofeed:
+    image: node:latest
+    volumes:
+      - .:/app
+    restart: unless-stopped
+    working_dir: /app
+    command: sh -c "npm install && npm run-script build-styles && npm start"
+    env_file: .env
+    ports:
+      - "8090:8080"
